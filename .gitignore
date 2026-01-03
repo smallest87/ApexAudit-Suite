@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.env/
+bin/
+Scripts/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System Files
+Thumbs.db
+desktop.ini
+
+# Project Specific - Data & Guides
+# Abaikan file PDF dan CSV jika Anda tidak ingin menyimpan data audit di Git
+*.pdf
+*.csv
+# File guides bersifat lokal untuk tiap dokumen PDF
+*.guides.json
+
+# Logs
+*.log
